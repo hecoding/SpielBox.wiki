@@ -38,7 +38,7 @@ usuarios.
 
 5. **Supuestos y dependencias**   
    Necesitamos una aplicación desarrollable en tres meses con los conocimientos obtenidos por un alumno de 3o de GIS y un grupo formado de 5 o 6 alumnos. Posibles riesgos de pérdida de proyecto, enfermedad o baja de algún integrante así como causas externas al equipo de desarrollo.   
-Estas causas pueden ser errores de infraestructura (UCM).
+Estas causas pueden ser errores de infraestructura (Universidad).
 
 6. **Requisitos futuros**   
    En el futuro añadir la posibilidad de añadir comentarios sobre los videojuegos que de la plataforma. Además se añadirá la posibilidad de que los desarrolladores puedan subir sus creaciones, también estará presente la posibilidad de que los desarrolladores puedan subir sus creaciones. Añadir una carga de entorno social (amigos, regalos...), así como lanzar la aplicación multiplataforma.
