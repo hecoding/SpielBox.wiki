@@ -787,7 +787,7 @@ de datos.
 
 4. **Requisitos lógicos de la base de datos**   
   #####Modelo del dominio
-  (image here)
+  ![Modelo del dominio](https://github.com/hecoding/SpielBox/blob/master/Modelo_del_dominio.png)
   * Versión inicial: Existen tres entidades, **Usuario** ​y **Biblioteca** ​tienen una relación 1 a n, y **Biblioteca** ​y **Videojuego** tienen una relación n a m, de la cual existe un atributo que es la **Copia**​. La clase **Usuario** tiene dos entidades especializadas, **Desarrollador** ​y **Cliente**​.
 
   * Versión avanzada: Existen tres entidades, **Plataforma** y **Programa** tienen una relación n a m y un atributo de la relación llamado **Espacio Total**​, y **Programa** ​y **Clasificación** ​tienen una relación 1 a n. La clase **Programa**​ tiene dos entidades especializadas, **Pago** ​y **Alquiler​**.
