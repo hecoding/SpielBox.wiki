@@ -277,241 +277,241 @@ Definen las acciones fundamentales que deben tener lugar en el software durante 
 
   4. **Estímulo plataformas.**   
      1. **Crear plataforma.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ añade una plataforma al sistema.
-­ **Entrada**:​ tipo.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: asigna un ID único e invariable a la plataforma y la
-añade en la base de datos según su tipo (windows, mac,
-android...).
-­ **Precondición**: ​plataforma inexistente.
-­ **Postcondición**: ​se inserta una plataforma en el sistema.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ añade una plataforma al sistema.   
+­ **Entrada**:​ tipo.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: asigna un ID único e invariable a la plataforma y la   
+añade en la base de datos según su tipo (windows, mac,   
+android...).   
+­ **Precondición**: ​plataforma inexistente.   
+­ **Postcondición**: ​se inserta una plataforma en el sistema.   
+­ **Efectos laterales**:    
+   
      2. **Modificar plataforma.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ edita el tipo de una plataforma.
-­ **Entrada**:​ ID plataforma y nuevo tipo.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca la plataforma en la base de datos, modifica su
-tipo y la guarda en el sistema.
-­ **Precondición**: ​que la plataforma exista.
-­ **Postcondición**: ​actualizar datos de la plataforma concreta.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ edita el tipo de una plataforma.   
+­ **Entrada**:​ ID plataforma y nuevo tipo.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca la plataforma en la base de datos, modifica su   
+tipo y la guarda en el sistema.   
+­ **Precondición**: ​que la plataforma exista.   
+­ **Postcondición**: ​actualizar datos de la plataforma concreta.   
+­ **Efectos laterales**:    
+   
      3. **Mostrar plataforma.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ Descripción: ​se muestra una plataforma dado un ID.
-­ **Entrada**:​ ID plataforma.
-­ Salida: se muestran los programas pertenecientes a esa
-plataforma.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos la plataforma requerida.
-­ **Precondición**: ​ID de plataforma existente en la base de datos.
-­ **Postcondición**: ​muestran plataforma.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ Descripción: ​se muestra una plataforma dado un ID.   
+­ **Entrada**:​ ID plataforma.   
+­ Salida: se muestran los programas pertenecientes a esa   
+plataforma.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos la plataforma requerida.   
+­ **Precondición**: ​ID de plataforma existente en la base de datos.   
+­ **Postcondición**: ​muestran plataforma.   
+­ **Efectos laterales**:    
+   
      4. **Mostrar plataformas.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ se muestra el tipo y el ID de todas las
-plataformas.
-­ **Entrada**:​ ­
-­ **Salida**:​ datos de la plataformas.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos todas las plataformas.
-­ **Precondición**: ​­
-­ **Postcondición**: ​muestran plataformas.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ se muestra el tipo y el ID de todas las   
+plataformas.   
+­ **Entrada**:​ ­   
+­ **Salida**:​ datos de la plataformas.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos todas las plataformas.   
+­ **Precondición**: ​­   
+­ **Postcondición**: ​muestran plataformas.   
+­ **Efectos laterales**:    
+   
      5. **Eliminar plataforma.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ elimina una plataforma.
-­ **Entrada**:​ ID plataforma.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: se elimina la plataforma de nuestro sistema.
-­ **Precondición**: ​que la plataforma exista.
-­ **Postcondición**: ​plataforma eliminada.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ elimina una plataforma.   
+­ **Entrada**:​ ID plataforma.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: se elimina la plataforma de nuestro sistema.   
+­ **Precondición**: ​que la plataforma exista.   
+­ **Postcondición**: ​plataforma eliminada.   
+­ **Efectos laterales**:    
+   
      6. **Añadir programa a la plataforma.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ añade un programa a una plataforma.
-­ Entrada: ID de plataforma, ID de programa, tamaño del
-programa en la plataforma.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: Se añade la ID del programa a la plataforma.
-­ **Precondición**: ​IDs existentes.
-­ **Postcondición**: ​programa añadido a la plataforma.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ añade un programa a una plataforma.   
+­ Entrada: ID de plataforma, ID de programa, tamaño del   
+programa en la plataforma.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: Se añade la ID del programa a la plataforma.   
+­ **Precondición**: ​IDs existentes.   
+­ **Postcondición**: ​programa añadido a la plataforma.   
+­ **Efectos laterales**:    
+   
      7. **Borrar programa de plataforma.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ Borra programa de una plataforma.
-­ **Entrada**:​ ID plataforma, ID programa.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: se elimina el ID de programa de la plataforma.
-­ **Precondición**: ​IDs existentes.
-­ **Postcondición**: ​programa eliminado de la plataforma.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ Borra programa de una plataforma.   
+­ **Entrada**:​ ID plataforma, ID programa.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: se elimina el ID de programa de la plataforma.   
+­ **Precondición**: ​IDs existentes.   
+­ **Postcondición**: ​programa eliminado de la plataforma.   
+­ **Efectos laterales**:    
+   
   5. **Estímulo clasificación.**   
      1. **Crear clasificación.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ se añade una clasificación al sistema.
-­ **Entrada**:​ dificultad.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operador sistema.
-­ Destino: ​sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: crea una nueva clasificación, le asigna un ID único y
-­ Precondición: que no exista una clasificación con los mismos
-­ **Postcondición**: ​se añade la clasificación en la base de datos.
-­ **Efectos laterales**: 
-lo inserta en la base de datos.
-valores.
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ se añade una clasificación al sistema.   
+­ **Entrada**:​ dificultad.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operador sistema.   
+­ Destino: ​sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: crea una nueva clasificación, le asigna un ID único y   
+­ Precondición: que no exista una clasificación con los mismos   
+­ **Postcondición**: ​se añade la clasificación en la base de datos.   
+­ **Efectos laterales**:    
+lo inserta en la base de datos.   
+valores.   
+   
      2. **Modificar clasificación.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ modifica la dificultad de una clasificación.
-­ **Entrada**:​ ID de la clasificación, nueva dificultad.
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operador sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: modifica la clasificación en la base de datos.
-­ **Precondición**: ​clasificación existente.
-­ **Postcondición**: ​clasificación modificada.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ modifica la dificultad de una clasificación.   
+­ **Entrada**:​ ID de la clasificación, nueva dificultad.   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operador sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: modifica la clasificación en la base de datos.   
+­ **Precondición**: ​clasificación existente.   
+­ **Postcondición**: ​clasificación modificada.   
+­ **Efectos laterales**:    
+   
      3. **Mostrar clasificación.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ muestra los datos de los programas que poseen
-esa clasificación.
-­ **Entrada**:​ ID de la clasificación.
-­ Salida: ​datos de la clasificación.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos la clasificación requerida.
-­ **Precondición**: ​clasificación existente.
-­ **Postcondición**: ​muestra la clasificación.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ muestra los datos de los programas que poseen   
+esa clasificación.   
+­ **Entrada**:​ ID de la clasificación.   
+­ Salida: ​datos de la clasificación.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos la clasificación requerida.   
+­ **Precondición**: ​clasificación existente.   
+­ **Postcondición**: ​muestra la clasificación.   
+­ **Efectos laterales**:    
+   
      4. **Mostrar clasificaciones.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ muestra todas las clasificaciones del sistema.
-­ **Entrada**:​ ­
-­ Salida: ​datos de las clasificaciones.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos las clasificación.
-­ **Precondición**: ​­
-­ **Postcondición**: ​muestra las clasificación.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ muestra todas las clasificaciones del sistema.   
+­ **Entrada**:​ ­   
+­ Salida: ​datos de las clasificaciones.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos las clasificación.   
+­ **Precondición**: ​­   
+­ **Postcondición**: ​muestra las clasificación.   
+­ **Efectos laterales**:    
+   
      5. **Eliminar clasificación.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ elimina la clasificación.
-­ **Entrada**:​ ID de la clasificación.
-­ Salida: ​mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: borra la clasificación de la base de datos.
-­ **Precondición**: ​que la clasificación exista.
-­ **Postcondición**: ​elimina la clasificación de la base de datos.
-­ **Efectos laterales**: 
-
-  6. **Estímulo programas.**
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ elimina la clasificación.   
+­ **Entrada**:​ ID de la clasificación.   
+­ Salida: ​mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: borra la clasificación de la base de datos.   
+­ **Precondición**: ​que la clasificación exista.   
+­ **Postcondición**: ​elimina la clasificación de la base de datos.   
+­ **Efectos laterales**:    
+   
+  6. **Estímulo programas.**   
      1. **Crear programa.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ añade un programa al sistema.
-­ Entrada: nombre, versión, requisitos, funcionalidad, precio,
-­ **Salida**:​ mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: asigna un ID al programa, obliga a que le asigne una
-tipo de programa(pago o alquiler).
-plataforma además de una clasificación y lo añade en la base
-de datos.
-­ **Precondición**: ​que el programa no exista.
-­ **Postcondición**: ​se crea el programa en el sistema.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ añade un programa al sistema.   
+­ Entrada: nombre, versión, requisitos, funcionalidad, precio,   
+­ **Salida**:​ mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: asigna un ID al programa, obliga a que le asigne una   
+tipo de programa(pago o alquiler).   
+plataforma además de una clasificación y lo añade en la base   
+de datos.   
+­ **Precondición**: ​que el programa no exista.   
+­ **Postcondición**: ​se crea el programa en el sistema.   
+­ **Efectos laterales**:    
+   
      2. **Modificar programa.**   
-­ **Prioridad**: alta.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ modifica los datos de un programa.
-­ **Entrada**:​ ID del programa y datos a modificar.
-­ Salida: ​mensaje.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: modifica el programa en la base de datos.
-­ **Precondición**: ​que el programa exista.
-­ **Postcondición**: ​programa modificado.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: alta.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ modifica los datos de un programa.   
+­ **Entrada**:​ ID del programa y datos a modificar.   
+­ Salida: ​mensaje.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: modifica el programa en la base de datos.   
+­ **Precondición**: ​que el programa exista.   
+­ **Postcondición**: ​programa modificado.   
+­ **Efectos laterales**:    
+   
      3. **Mostrar programa.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ muestra la información de un programa.
-­ **Entrada**:​ ID programa.
-­ **Salida**:​ información del programa.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos el programa requerido.
-­ **Precondición**: ​programa existente.
-­ **Postcondición**: ​muestra el programa.
-­ **Efectos laterales**: 
-
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ muestra la información de un programa.   
+­ **Entrada**:​ ID programa.   
+­ **Salida**:​ información del programa.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos el programa requerido.   
+­ **Precondición**: ​programa existente.   
+­ **Postcondición**: ​muestra el programa.   
+­ **Efectos laterales**:    
+   
      4. **Mostrar programas.**   
-­ **Prioridad**: media.
-­ **Estabilidad**: ​alta.
-­ **Descripción**:​ muestra información de todos los programas.
-­ **Entrada**:​ ­
-­ **Salida**:​ información de todos los programas.
-­ **Origen**:​ operario sistema.
-­ **Destino**:​ sistema.
-­ **Necesita**: base de datos.
-­ **Acción**: busca en la base de datos todos los programas.
-­ **Precondición**: ​­
-­ **Postcondición**: ​muestra todos los programas.
+­ **Prioridad**: media.   
+­ **Estabilidad**: ​alta.   
+­ **Descripción**:​ muestra información de todos los programas.   
+­ **Entrada**:​ ­   
+­ **Salida**:​ información de todos los programas.   
+­ **Origen**:​ operario sistema.   
+­ **Destino**:​ sistema.   
+­ **Necesita**: base de datos.   
+­ **Acción**: busca en la base de datos todos los programas.   
+­ **Precondición**: ​­   
+­ **Postcondición**: ​muestra todos los programas.   
 ­ **Efectos laterales**: 
 
      5. **Eliminar programa.**   
